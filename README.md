@@ -28,7 +28,7 @@ The script reads one table, `products`, in a database named `sales`.
 ## How to run
 
 1. Use MySQL 8.0 or later (the script needs CTEs and window functions).
-2. Load your data into `sales.products`.
+2. Install the packages: `pip install pandas sqlalchemy pymysql`. Create a MySQL database named `sales`, put `amazon.csv` in the project folder and run `python load_data.py`.
 3. Open `analysis.sql`, run `USE sales;`, then run **one query at a time**.
 4. Start with A1 to check data quality before trusting later results.
 
